@@ -1,0 +1,237 @@
+:root {
+    --font-xs: 0.75rem;    /* 12px */
+    --font-sm: 0.875rem;   /* 14px */
+    --font-base: 1rem;     /* 16px */
+    --font-lg: 1.125rem;   /* 18px */
+    --font-xl: 1.25rem;    /* 20px */
+    --font-2xl: 1.5rem;    /* 24px */
+    --font-3xl: 1.875rem;  /* 30px */
+    --font-4xl: 2.25rem;   /* 36px */
+
+    --color-primary: #684551;
+    --color-secondary: #698f3f;
+    --color-background: #dbd5b5;
+    --color-text: #01110a;
+    --color-muted: #001011;
+    
+    /* Variations */
+    --color-primary-light: #6ccff6;
+    --color-primary-dark: #353531;
+}
+
+
+
+body{
+    background-color: var(--color-background);
+    font-family:'Roboto', sans-serif;
+    font-size: var(--font-base);
+    line-height: 1.6;
+    color:var(--color-text);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "navbar"
+        "main"
+        "footer";
+
+    gap: 20px;
+    margin: 20px;
+}
+h1 {
+    font-family: 'Google Sans Flex', sans-serif;
+    font-size: var(--font-4xl);
+    font-weight: 600;
+    color: var(--color-primary)
+}
+
+h2{
+    font-family: 'Google Sans Flex', sans-serif;
+    font-size: var(--font-3xl);
+    font-weight: 400;
+    color: var(--color-text);
+}
+h4{
+    font-family: 'Google Sans Flex', sans-serif;
+    font-size: var(--font-2xl);
+    font-weight: 200;
+    color: var(--color-secondary);
+}
+
+
+small,
+.caption {
+  font-size: var(--font-sm);
+}
+button{
+    color: var(--color-secondary);
+    transition: all 0.3s ease;
+}
+a{
+    color: var( --color-muted)
+}
+.navbar{
+    display: Flex;
+    flex-direction: column;
+    align-content:center;
+    gap: 15px;
+}
+.hamburger {
+    display: block;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.nav-links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-row {
+    display:grid;
+    grid-template-columns: repeat 1fr;
+    gap: 20px;
+}
+
+.card {
+    
+    display:flex;
+    flex:1 1 300px;
+    flex-direction:column;
+    background-color:var(--color-primary-dark);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px;
+    
+}
+.footer{
+    display:flex;
+    flex-direction:column;
+   background-color:var(--color-primary);
+   padding:20px;
+   color:white;
+   grid-area: footer;
+}
+.footer-c{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+
+}
+    
+.footer-b{
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 20px;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat 1fr;
+    gap: 20px;
+}
+
+.gallery img {
+   display:flex;
+    flex:1 1 300px;
+    flex-direction:column;
+    background-color:var(--color-primary-dark);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px;
+}
+.header{
+    grid-area: header;
+}
+
+nav{
+    grid-area: navbar;
+}
+
+main{
+    grid-area: main;
+}
+
+
+/* Mobile first - base styles */
+
+/* Tablet */
+@media (min-width: 768px) {
+  .nav-links{
+    flex-direction: row;
+  } 
+  .card-row{
+    grid-template-columns:repeat(2, 1fr) ;
+  } 
+  .gallery{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    body {
+        grid-template-columns: repeat(1, 3fr);
+        grid-template-areas:
+            "header header"
+            "navbar main"
+            "footer footer";
+    }
+
+    .navbar{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+.nav-links{
+    flex-direction: row;
+}
+    .card-row {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .contact-container{
+    grid-template-columns:2fr 1fr;
+}
+
+/* Large Desktop */
+@media (min-width: 1280px) {
+    body {
+        max-width: 1400px;
+        margin: 20px auto;
+    }
+
+    .gallery {
+        gap: 30px;
+    }
+
+    .card-row {
+        gap: 30px;
+    }
+}
+#menu-toggle:checked + .hamburger + .nav-links {
+    display: flex;}
+
+    /* Buttons */
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Links */
+a:hover {
+    color: var(--color-primary);
+}
+
+/* Cards */
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+a:focus, button:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+     <nav class="navbar"> 
+        <div class="Logo">Logo</div>
+        <section>
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT ME</a></li>
+                <li><a href="projects.html">PROJECTS SHOWCASE</a></li>
+                <li><a href="Contact.html">CONTACT FORM</a></li>
+                <li><a href="images.html">IMAGE FOLDER</a></li>
+            </ul>
+        </section>
+    </nav>
+
+    <h1>Contact</h1>
+    <main>
+
+    <form action="#" method="post">
+
+        <fieldset class="contact-container"></fieldset>
+            <legend>
+                <h2>your Contact Information</h2>
+            </legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            <br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            <br>
+
+            <label for="phone">Phone:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+            <br>
+
+            <label for="subject">Subject:</label><br>
+            <select id="subject" name="subject">
+                <option value="general">General Inquiry</option>
+                <option value="support">Support</option>
+                <option value="feedback">Feedback</option>
+            </select>
+            <br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" placeholder="Write your message here" minlength="50"
+                required></textarea>
+            <br>
+
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Subscribe to our newsletter</label>
+            <br>
+
+            <button type="submit">Submit</button>
+
+
+            
+        </fieldset>
+        
+    </form>
+    </main>
+    <footer class="footer">
+
+    <div class="footer-c">
+
+        <div>
+            <h2>Location & Availability</h2>
+            <p>Nairobi, Kenya</p>
+            <p>Time Zone: EAT (UTC+3)</p>
+        </div>
+
+        <div>
+            <h2>Social Media</h2>
+            <ul>
+                <li><a href="https://github.com/okolla-immaculate">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/immaculate-okolla-29900426a">LinkedIn</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Contact</h2>
+            <p>immaculateokolla@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-b">
+        <p>&copy; 2026 Copyright reserved by Okolla.</p>
+    </div>
+
+</footer>
+
+</body>
+
+</html>
